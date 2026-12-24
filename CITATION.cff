@@ -17,8 +17,8 @@ authors:
     affiliation: "Biomedical Engineering Department, Faculty of Engineering, Capital University (Formerly Helwan University), Cairo, Egypt"
 license: MIT
 repository-code: "https://github.com/Gameel2026/fi-cue-controller"
-doi: 10.5281/zenodo.23970615
-version: 1.2.0
+doi: 10.5281/zenodo.23955452
+version: 1.3.0
 keywords:
   - freezing of gait
   - Parkinson's disease

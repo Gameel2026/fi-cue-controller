@@ -1,0 +1,11 @@
+analysis,dataset,detector,patients,no_cue,with_episodes,no_cue_with_episodes
+post hoc,kaggle_test_tdcsfog,D3_FI_gate_smooth_hyst,9,0,9,0
+post hoc,kaggle_test_tdcsfog,D4_D3_plus_arrest,9,0,9,0
+post hoc,kaggle_test_defog,D3_FI_gate_smooth_hyst,19,2,19,2
+post hoc,kaggle_test_defog,D4_D3_plus_arrest,19,0,19,0
+post hoc,fogstar,D3_FI_gate_smooth_hyst,22,14,16,10
+post hoc,fogstar,D4_D3_plus_arrest,22,11,16,8
+post hoc,multimodal,D3_FI_gate_smooth_hyst,6,1,6,1
+post hoc,multimodal,D4_D3_plus_arrest,6,1,6,1
+post hoc,stanford,D3_FI_gate_smooth_hyst,7,2,7,2
+post hoc,stanford,D4_D3_plus_arrest,7,2,7,2

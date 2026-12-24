@@ -1,0 +1,5 @@
+analysis,dataset,episodes_type,episodes,covered_with_gate,covered_without_gate,only_without_gate,only_with_gate,missed_both
+post hoc,tdcsfog,kinetic,1060,439,459,20,0,601
+post hoc,tdcsfog,akinetic,61,9,13,4,0,48
+post hoc,defog,kinetic,540,126,130,4,0,410
+post hoc,defog,akinetic,264,37,76,39,0,188

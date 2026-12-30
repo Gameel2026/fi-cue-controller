@@ -39,10 +39,16 @@ Later commits add the post hoc checks, the embedded implementation and the archi
 | Further checks | `s14_sensitivity.py`, `s15_patient_latency.py`, `s16_latency_window.py`, `s17_home_smoothing.py`, `s18_nested_tuning.py`, `s19_precision_gate_ap.py`, `s20_precision_chance_cnn_test.py`, `s21_timing_literature_fi.py` |
 | Strict episode coverage (post hoc) | `s22_strict_coverage.py`, `s23_strict_bh.py` |
 | Threshold transfer, energy gate, delay, akinetic episodes and pooled external data (post hoc) | `s24_reproduce_d3.py`, `s25_threshold_transfer.py`, `s26_energy_gate.py`, `s27_delay_duration.py`, `s28_akinetic.py`, `s29_external_pooled.py`, `s30_follow_up.py` |
+| DeFOG development results with the corrected event times (post hoc) | `s33_corrected_times.py` |
 | Embedded | `mcu/` (C code for a Cortex-M4F, emulator run and agreement with Python) |
 
 Shared settings are in `fi_config.py`. Set the data paths to local copies of the datasets before running.
 Scripts `s24`–`s30` read the prepared data from the folder given in the environment variable `FI_DATA_ROOT`. `s24` recomputes the published D3 results first, and the outputs are in `results_fi/posthoc/s24*`–`s30*`.
+
+## Versions of the DeFOG event times
+The controllers were developed and frozen with the event times of the public DeFOG archive. Corrected event times were released on the contest platform in 2023.
+The DeFOG development results with the corrected times are in `results_fi/corrected_times/`, and `corrected_event_times/README.md` describes how they were obtained. The first results are kept and labelled in `results_fi/README.md`.
+The frozen settings and all held-out and external results are unchanged.
 
 ## Data
 The study uses public data: the FoG detection contest data (Salomon et al., Nat. Commun. 2024; Zenodo doi:10.5281/zenodo.12565292), Daphnet, FoG-STAR, a multimodal FoG dataset and a Stanford FoG dataset.

@@ -1,0 +1,16 @@
+event_times,dataset,minutes,fold,quantile,lam,training_gain_points
+corrected,defog,1,0,50,1.0,5.150664765146985
+corrected,defog,1,1,50,1.0,7.6807259454527035
+corrected,defog,1,2,50,1.0,3.6937229940064036
+corrected,defog,1,3,50,1.0,5.845939758495309
+corrected,defog,1,4,50,1.0,6.78075420177958
+corrected,defog,2,0,50,0.5,1.7058471730229599
+corrected,defog,2,1,50,0.5,3.5648382844976254
+corrected,defog,2,2,50,1.0,1.0872090321981034
+corrected,defog,2,3,50,1.0,3.2113839385913785
+corrected,defog,2,4,50,1.0,2.897697848500542
+corrected,defog,3,0,50,0.5,3.3661498826885
+corrected,defog,3,1,50,0.5,2.66146202980838
+corrected,defog,3,2,50,1.0,3.35269246852204
+corrected,defog,3,3,90,1.0,4.716972662387221
+corrected,defog,3,4,50,1.0,4.750247163504547

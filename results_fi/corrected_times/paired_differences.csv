@@ -1,0 +1,3 @@
+event_times,difference,coverage_points,ci_low,ci_high
+corrected,D3_FI_gate_smooth_hyst - D0_FI,17.42605915267786,10.578960189124288,24.470955418491187
+corrected,D5_LR_hyst - D3_FI_gate_smooth_hyst,13.109512390087932,6.31190896729847,20.95751896618233

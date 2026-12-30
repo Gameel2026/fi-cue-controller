@@ -1,7 +1,7 @@
 {
   "title": "fi-cue-controller: measured failure modes of the Freeze Index and an interpretable freezing-of-gait cue controller",
   "upload_type": "software",
-  "description": "Analysis plan, amendment, code, frozen configurations, results and embedded Cortex-M4F implementation of a study that measured where the Freeze Index fails on a single lower-back accelerometer and tested an interpretable freezing-of-gait cue controller on unseen data. The plan and code were committed before the development analyses, and the controllers were frozen before any external data were opened. Raw data are not redistributed.",
+  "description": "Analysis plan, amendment, code, frozen configurations, results and embedded Cortex-M4F implementation of a study that measured where the Freeze Index fails on a single lower-back accelerometer and tested an interpretable freezing-of-gait cue controller on unseen data. The plan and code were committed before the development analyses, and the controllers were frozen before any external data were opened. Raw data are not redistributed. Version 1.4.0 adds the development results on DeFOG with the corrected event times.",
   "creators": [
     {"name": "Soliman, Ahmed M.", "affiliation": "Biomedical Engineering Department, Faculty of Engineering, Capital University (Formerly Helwan University), Cairo, Egypt"},
     {"name": "Gamil, Doaa Y. Nashaat", "affiliation": "Biomedical Engineering Department, Faculty of Engineering, Capital University (Formerly Helwan University), Cairo, Egypt"},
